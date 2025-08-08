@@ -1,0 +1,168 @@
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9fbfd;
+    color: #222;
+    line-height: 1.6;
+  }
+
+  header {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+    text-align: center;
+    padding: 4rem 1rem 2rem;
+  }
+
+  header h1 {
+    font-size: 2.8rem;
+    font-weight: 600;
+  }
+
+  .tagline {
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+    opacity: 0.95;
+  }
+
+  main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 2rem 1rem;
+  }
+
+  .about {
+    margin-bottom: 3rem;
+  }
+
+  .about-card {
+    background: rgb(249, 249, 249);
+    border-radius: 18px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    gap: 1.5rem;
+  }
+
+  .profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .about-text h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .skills {
+    margin-bottom: 3rem;
+    text-align: center;
+  }
+
+  .skills h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+
+  .skill-tags span {
+    background: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    font-weight: 500;
+    border-left: 4px solid #4facfe;
+  }
+
+  .projects {
+    margin-bottom: 3rem;
+  }
+
+  .projects h2 {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .projects-grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+
+  .project-card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+    overflow: hidden;
+    padding: 1rem;
+  }
+
+  .project-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+  }
+
+  .project-card h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+  }
+
+  .bottom-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 3rem;
+  }
+
+  .resume, .contact {
+    flex: 1 1 45%;
+  }
+
+  .resume h2, .contact h2 {
+    margin-bottom: 0.8rem;
+  }
+
+  .btn {
+    display: inline-block;
+    background: #4facfe;
+    color: rgb(68, 54, 54);
+    padding: 0.75rem 1.25rem;
+    border-radius: 30px;
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .btn:hover {
+    background: #00c6ff;
+  }
+
+  .contact a {
+    color: #007bff;
+    text-decoration: none;
+  }
+
+  footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+  }
